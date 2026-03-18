@@ -1,0 +1,3 @@
+2026-03-17 23:51:28 | INFO | TestEngine | Pre-test phase
+2026-03-17 23:51:28 | INFO | LocalTestInterface | Local interface ready
+2026-03-17 23:51:29 | INFO | EthernetDeviceDetectionTest | EthernetDeviceDetectionTest: PASS

@@ -1,0 +1,15 @@
+{
+  "SUT": [
+    {
+      "platform": "linux",
+      "interfaces": [
+        { "type": "local" }
+      ]
+    }
+  ],
+  "tests": {
+    "EthernetDeviceDetectionTest": {},
+    "EthernetLinkStatusTest": {},
+    "EthernetConnectivityTest": {}
+  }
+}
