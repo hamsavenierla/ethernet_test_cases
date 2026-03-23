@@ -33,6 +33,15 @@
     "CpuCoreCountTest": {
       "min_cores": 1
     },
+    "CpuMonitorUsageTest": {
+      "monitoring_tool": "htop"
+    },
+    "CpuStressTest": {
+      "timeout": "10s"
+    },
+    "CpuFrequencyTest": {
+      "threads": 1
+    },
     "EthernetDeviceDetectionTest": {
       "expected_device": "eth0"
     },

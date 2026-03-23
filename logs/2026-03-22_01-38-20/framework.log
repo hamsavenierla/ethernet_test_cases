@@ -1,0 +1,9 @@
+2026-03-22 01:38:20 | INFO | TestEngine | Pre-test phase
+2026-03-22 01:38:22 | INFO | SSHInterface | [CONNECTED] 192.168.7.2
+2026-03-22 01:38:22 | INFO | LocalTestInterface | Local interface ready
+2026-03-22 01:38:22 | INFO | BeaglePlatform | Detected OS: linux
+2026-03-22 01:38:22 | INFO | EthernetLinkStatusTest | Running Ethernet Link Status Test
+2026-03-22 01:38:22 | WARNING | EthernetLinux | dmesg not permitted, falling back to ip link show
+2026-03-22 01:38:22 | INFO | EthernetLinkStatusTest | Output: up
+2026-03-22 01:38:22 | INFO | EthernetLinkStatusTest | EthernetLinkStatusTest: PASS
+2026-03-22 01:38:22 | INFO | SSHInterface | [DISCONNECTED] 192.168.7.2

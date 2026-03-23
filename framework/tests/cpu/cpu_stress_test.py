@@ -13,16 +13,20 @@ for parent in current.parents:
 
 from framework.tests.base_test import BaseTest
 from framework.utilities.os_utils.api_intf_os_base import OSBaseAPI
+from framework.core.testbed_utils import TestbedUtils
 
 class CpuStressTest(BaseTest):
     def pre_test(self):
         super().pre_test()
         self.logger.info("Executing pre-test for CpuStressTest")
+        testbed_utils = TestbedUtils(self.user_input.args.config)
+        self.timeout = testbed_utils.get_value("timeout")
+        self.logger.info(f"The timeout is {self.timeout}")
 
     def do_test(self):
         self.logger.info("Running CPU Stress Test")
         cpu_obj = OSBaseAPI(self.platform_obj)
-        output, error, exit_status = cpu_obj.cpu.test_cpu_stress()
+        output, error, exit_status = cpu_obj.cpu.test_cpu_stress(self.timeout)
         
         self.logger.info(f"Stress Test Output: {output}")
         

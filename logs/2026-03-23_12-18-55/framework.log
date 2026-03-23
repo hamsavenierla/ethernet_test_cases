@@ -1,0 +1,10 @@
+2026-03-23 12:18:55 | INFO | TestEngine | Pre-test phase
+2026-03-23 12:18:56 | INFO | SSHInterface | [CONNECTED] 192.168.7.2
+2026-03-23 12:18:56 | INFO | LocalTestInterface | Local interface ready
+2026-03-23 12:18:57 | INFO | BeaglePlatform | Detected OS: linux
+2026-03-23 12:18:57 | INFO | CpuMonitorUsageTest | Executing pre-test for CpuMonitorUsageTest
+2026-03-23 12:18:57 | INFO | CpuMonitorUsageTest | Running CPU Monitor Usage Test
+2026-03-23 12:18:57 | ERROR | CPULinux | CPU Usage Monitoring failed: Error opening terminal: unknown.
+2026-03-23 12:18:57 | INFO | CpuMonitorUsageTest | Monitor Usage Output: 
+2026-03-23 12:18:57 | INFO | CpuMonitorUsageTest | CpuMonitorUsageTest: FAIL
+2026-03-23 12:18:57 | INFO | SSHInterface | [DISCONNECTED] 192.168.7.2

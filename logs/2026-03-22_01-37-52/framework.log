@@ -1,0 +1,29 @@
+2026-03-22 01:37:52 | INFO | TestEngine | Pre-test phase
+2026-03-22 01:37:54 | INFO | SSHInterface | [CONNECTED] 192.168.7.2
+2026-03-22 01:37:54 | INFO | LocalTestInterface | Local interface ready
+2026-03-22 01:37:54 | INFO | BeaglePlatform | Detected OS: linux
+2026-03-22 01:37:54 | INFO | EthernetDeviceDetectionTest | Running Ethernet Device Detection Test
+2026-03-22 01:37:54 | INFO | EthernetDeviceDetectionTest | Output: 1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+2: eno5np0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc mq state DOWN mode DEFAULT group default qlen 1000
+    link/ether d4:f5:ef:57:5b:00 brd ff:ff:ff:ff:ff:ff
+    altname enp93s0f0np0
+3: ens1f0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc mq state DOWN mode DEFAULT group default qlen 1000
+    link/ether 48:df:37:1f:75:38 brd ff:ff:ff:ff:ff:ff
+    altname enp18s0f0
+4: eno6np1: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc mq state DOWN mode DEFAULT group default qlen 1000
+    link/ether d4:f5:ef:57:5b:08 brd ff:ff:ff:ff:ff:ff
+    altname enp93s0f1np1
+5: ens1f1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP mode DEFAULT group default qlen 1000
+    link/ether 48:df:37:1f:75:39 brd ff:ff:ff:ff:ff:ff
+    altname enp18s0f1
+6: ens1f2: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc mq state DOWN mode DEFAULT group default qlen 1000
+    link/ether 48:df:37:1f:75:3a brd ff:ff:ff:ff:ff:ff
+    altname enp18s0f2
+7: ens1f3: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc mq state DOWN mode DEFAULT group default qlen 1000
+    link/ether 48:df:37:1f:75:3b brd ff:ff:ff:ff:ff:ff
+    altname enp18s0f3
+94: enx247625f59ce7: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP mode DEFAULT group default qlen 1000
+    link/ether 24:76:25:f5:9c:e7 brd ff:ff:ff:ff:ff:ff
+2026-03-22 01:37:54 | INFO | EthernetDeviceDetectionTest | EthernetDeviceDetectionTest: PASS
+2026-03-22 01:37:54 | INFO | SSHInterface | [DISCONNECTED] 192.168.7.2

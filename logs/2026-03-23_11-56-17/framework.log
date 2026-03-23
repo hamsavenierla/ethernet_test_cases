@@ -1,0 +1,17 @@
+2026-03-23 11:56:17 | INFO | TestEngine | Pre-test phase
+2026-03-23 11:56:20 | INFO | SSHInterface | [CONNECTED] 192.168.7.2
+2026-03-23 11:56:20 | INFO | LocalTestInterface | Local interface ready
+2026-03-23 11:56:21 | INFO | BeaglePlatform | Detected OS: linux
+2026-03-23 11:56:21 | INFO | CpuStressTest | Executing pre-test for CpuStressTest
+2026-03-23 11:56:21 | INFO | CpuStressTest | The timeout is 10s
+2026-03-23 11:56:21 | INFO | CpuStressTest | Running CPU Stress Test
+2026-03-23 11:56:31 | INFO | CpuStressTest | Stress Test Output: stress-ng: info:  [1436] setting to a 10 secs run per stressor
+stress-ng: info:  [1436] dispatching hogs: 1 cpu
+stress-ng: info:  [1436] note: system has only 882 MB of free memory and swap, recommend using --oom-avoid
+stress-ng: info:  [1436] skipped: 0
+stress-ng: info:  [1436] passed: 1: cpu (1)
+stress-ng: info:  [1436] failed: 0
+stress-ng: info:  [1436] metrics untrustworthy: 0
+stress-ng: info:  [1436] successful run completed in 10.07 secs
+2026-03-23 11:56:31 | INFO | CpuStressTest | CpuStressTest: PASS
+2026-03-23 11:56:31 | INFO | SSHInterface | [DISCONNECTED] 192.168.7.2

@@ -1,0 +1,8 @@
+2026-03-22 01:24:29 | INFO | TestEngine | Pre-test phase
+2026-03-22 01:24:31 | INFO | SSHInterface | [CONNECTED] 192.168.7.2
+2026-03-22 01:24:31 | INFO | LocalTestInterface | Local interface ready
+2026-03-22 01:24:32 | INFO | BeaglePlatform | Detected OS: linux
+2026-03-22 01:24:32 | INFO | EthernetLinkStatusTest | Running Ethernet Link Status Test
+2026-03-22 01:24:32 | ERROR | EthernetLinkStatusTest | Exception in link status: 'tuple' object has no attribute 'lower'
+2026-03-22 01:24:32 | INFO | EthernetLinkStatusTest | EthernetLinkStatusTest: FAIL
+2026-03-22 01:24:32 | INFO | SSHInterface | [DISCONNECTED] 192.168.7.2

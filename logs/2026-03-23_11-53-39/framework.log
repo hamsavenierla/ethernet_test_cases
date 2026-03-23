@@ -1,0 +1,6 @@
+2026-03-23 11:53:39 | INFO | TestEngine | Pre-test phase
+2026-03-23 11:53:43 | INFO | SSHInterface | [CONNECTED] 192.168.7.2
+2026-03-23 11:53:43 | INFO | LocalTestInterface | Local interface ready
+2026-03-23 11:53:43 | INFO | BeaglePlatform | Detected OS: linux
+2026-03-23 11:53:43 | INFO | CpuStressTest | Executing pre-test for CpuStressTest
+2026-03-23 11:53:43 | INFO | CpuStressTest | Running CPU Stress Test
